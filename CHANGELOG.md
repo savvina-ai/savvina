@@ -2,6 +2,15 @@
 
 <!-- version list -->
 
+## v3.0.5 (2026-12-14)
+
+### Bug Fixes
+
+- **deps**: Bump react-router to 8.5.4 and override minimatch, cross-spawn, ws to patched versions
+  ([#32](https://github.com/savvina-ai/savvina/pull/32),
+  [`b596bd1`](https://github.com/savvina-ai/savvina/commit/b596bd100d1bfe6dda4d1be94af8a8fce5003e18))
+
+
 ## v3.0.4 (2026-11-13)
 
 ### Bug Fixes
